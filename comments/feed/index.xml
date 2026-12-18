@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	
+	xmlns:georss="http://www.georss.org/georss"
+	xmlns:geo="http://www.w3.org/2003/01/geo/wgs84_pos#"
+	
+	>
+<channel>
+	<title>
+	《小甜甜心田園地｜牧師娘 基督信仰分享》的留言	</title>
+	<atom:link href="./" rel="self" type="application/rss+xml" />
+	<link>./../../</link>
+	<description>牧師娘 基督信仰分享</description>
+	<lastBuildDate>Sat, 18 May 2024 02:40:19 +0000</lastBuildDate>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+	<item>
+		<title>
+		「蔡欣慧」發佈於〈省吃〉的留言		</title>
+		<link>./../../eat-sparingly#comment-22</link>
+
+		<dc:creator><![CDATA[蔡欣慧]]></dc:creator>
+		<pubDate>Thu, 16 May 2024 10:46:39 +0000</pubDate>
+		<guid isPermaLink="false">./../../?p=9698#comment-22</guid>
+
+					<description><![CDATA[您一生善心助人，福報滿溢，令尊令堂高壽、享天倫之樂，令人稱羨！]]></description>
+			<content:encoded><![CDATA[<p>您一生善心助人，福報滿溢，令尊令堂高壽、享天倫之樂，令人稱羨！</p>
+]]></content:encoded>
+		
+			</item>
+	</channel>
+</rss>
